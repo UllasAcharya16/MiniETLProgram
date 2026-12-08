@@ -1,0 +1,9 @@
+[
+    {"order_id": 101, "customer": "Ullas", "quantity": 2, "price": 500},
+    {"order_id": 102, "customer": "Rahul", "quantity": 3, "price": 300},
+    {"order_id": 103, "customer": "Priya", "quantity": 1, "price": 1000},
+    {"order_id": 101, "customer": "Ullas", "quantity": 2, "price": 500},
+    {"order_id": 104, "customer": "Rahul", "quantity": 2, "price": null},
+    {"order_id": 105, "customer": "", "quantity": 1, "price": 400},
+    {"order_id": 106, "customer": "Ullas", "quantity": 4, "price": 200}
+]
